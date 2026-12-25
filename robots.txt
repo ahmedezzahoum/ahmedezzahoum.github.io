@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmedezzahoum.github.io/affiliate-site/sitemap.xml
